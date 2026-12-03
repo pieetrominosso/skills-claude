@@ -181,3 +181,22 @@ Origem: plugin `superpowers`
 | writing-skills | superpowers | Cria e verifica novas skills |
 | using-superpowers | superpowers | Como encontrar e usar as skills no início da conversa |
 | diagnosing-superpowers | superpowers | Diagnostica sessões em que o fluxo deu errado |
+
+---
+
+## 8. Skills adicionadas da lista de referência
+
+Pastas em `skills/`. Cada item abaixo aponta para o repositório de origem.
+
+| Pasta | Origem | Conteúdo |
+|---|---|---|
+| `skills/taste/` | [senlindesign/taste-skill](https://github.com/senlindesign/taste-skill) | Skill única (taste) |
+| `skills/impeccable/` | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | Skill impeccable (versão `.claude`) |
+| `skills/emil-kowalski/` | [emilkowalski/skill](https://github.com/emilkowalski/skill) | Todas as skills de animação e design de Emil Kowalski |
+| `skills/ui-ux-pro-max/` | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | Conjunto UI UX Pro Max (6 skills) |
+| `skills/awesome-design/` | [bergside/awesome-design-skills](https://github.com/bergside/awesome-design-skills) | Coleção de estilos de design (cerca de 30 skills) |
+| `skills/frontend-design/` | [anthropics/skills](https://github.com/anthropics/skills) | Frontend Design, da Anthropic |
+| `skills/playwright/` | [lackeyjb/playwright-skill](https://github.com/lackeyjb/playwright-skill) | Automação de navegador com Playwright |
+| `skills/stitch/` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Skills do Google Stitch (design e build) |
+| `skills/diagram-design/` | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Diagramas editoriais |
+| `skills/astryx/` | [meta/astryx](https://github.com/meta/astryx) | Skill do design system Astryx, da Meta |
