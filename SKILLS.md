@@ -210,7 +210,6 @@ Pastas em `skills/`. Cada item abaixo aponta para o repositório de origem.
 |---|---|---|
 | `skills/unslop/` | [heydamir/unslop](https://github.com/heydamir/unslop) | Skill unslop, com agentes, referências e scripts |
 | `skills/find-skills/` | [vercel-labs/skills](https://github.com/vercel-labs/skills) | Skill para encontrar e instalar outras skills |
-| `skills/taste-leonxlnx/` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Outra versão do taste (`design-taste-frontend`), com scripts de gate, assets e referências. Diferente de `skills/taste/` |
 | `skills/superpowers/` | [obra/superpowers](https://github.com/obra/superpowers) | 15 skills de processo de desenvolvimento (a seção 7 deste arquivo lista todas) |
 
 Já existentes e idênticas à origem: `skills/impeccable/` ([pbakaus/impeccable](https://github.com/pbakaus/impeccable)).
