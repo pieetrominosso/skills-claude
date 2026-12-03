@@ -200,3 +200,4 @@ Pastas em `skills/`. Cada item abaixo aponta para o repositório de origem.
 | `skills/stitch/` | [google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills) | Skills do Google Stitch (design e build) |
 | `skills/diagram-design/` | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | Diagramas editoriais |
 | `skills/astryx/` | [meta/astryx](https://github.com/meta/astryx) | Skill do design system Astryx, da Meta |
+| `skills/caveman/` | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | Modo de resposta curta e direta (fala "tipo homem das cavernas", menos tokens) |
